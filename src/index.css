@@ -1,0 +1,45 @@
+@import "tailwindcss/base";
+@import "tailwindcss/components";
+@import "tailwindcss/utilities";
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  color: #111827; /* gray-900 */
+  background: linear-gradient(180deg, #ffeacc 0%, #ffe0c2 50%, #ffe9d9 100%);
+}
+
+@keyframes fade-in {
+  from { opacity: 0; transform: translateY(2px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-in {
+  animation: fade-in 200ms ease-out;
+}
+
+/* Utility helpers */
+.container {
+  max-width: 64rem; /* 5xl */
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1rem; /* 4 */
+  padding-right: 1rem; /* 4 */
+}
+
+/* Better default link styles */
+a {
+  color: #1d4ed8; /* brand-700 */
+  text-decoration: none;
+}
+
+.dark a { color: #60a5fa; /* brand-400 */ }
+
+a:hover { text-decoration: underline; }
+
+/* Typography spacing */
+h1, h2, h3, h4, h5, h6 {
+  letter-spacing: -0.025em; /* tracking-tight */
+}
